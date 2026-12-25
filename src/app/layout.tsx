@@ -82,42 +82,58 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: PROFILE_DATA.name,
-  jobTitle: PROFILE_DATA.currentRole,
-  worksFor: {
-    "@type": "Organization",
-    name: PROFILE_DATA.currentCompany,
+  "@type": "ProfilePage",
+  dateModified: "2026-12-25",
+  mainEntity: {
+    "@type": "Person",
+    name: PROFILE_DATA.name,
+    jobTitle: PROFILE_DATA.currentRole,
+    worksFor: {
+      "@type": "Organization",
+      name: PROFILE_DATA.currentCompany,
+    },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Kolkata",
+      addressCountry: "IN",
+    },
+    email: PROFILE_DATA.email,
+    telephone: PROFILE_DATA.phone,
+    url: SITE_URL,
+    sameAs: [
+      "https://github.com/gitcoder-23",
+      "https://www.linkedin.com/in/prabhat-kanti-pandit-softwareengineer/",
+      "https://obsidian-ai-1.vercel.app/",
+    ],
+    hasCredential: [
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Claude AI Certificate",
+        recognizedBy: { "@type": "Organization", name: "Anthropic" },
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Google Cloud All Certificate Programs",
+        recognizedBy: { "@type": "Organization", name: "Google Cloud" },
+      },
+    ],
+    knowsAbout: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "Node.js",
+      "Python",
+      "Django",
+      "FastAPI",
+      "React Native",
+      "Flutter",
+      "PostgreSQL",
+      "Google Cloud Platform",
+      "Claude AI",
+      "AI Agents",
+    ],
   },
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Kolkata",
-    addressCountry: "IN",
-  },
-  email: PROFILE_DATA.email,
-  telephone: PROFILE_DATA.phone,
-  url: SITE_URL,
-  sameAs: [
-    "https://github.com/gitcoder-23",
-    "https://www.linkedin.com/in/prabhat-kanti-pandit-softwareengineer/",
-    "https://obsidian-ai-1.vercel.app/",
-  ],
-  knowsAbout: [
-    "React.js",
-    "Next.js",
-    "TypeScript",
-    "JavaScript",
-    "Node.js",
-    "Python",
-    "Django",
-    "FastAPI",
-    "React Native",
-    "Flutter",
-    "PostgreSQL",
-    "Google Cloud Platform",
-    "Claude AI",
-    "AI Agents",
-  ],
 };
 
 export default function RootLayout({
