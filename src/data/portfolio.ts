@@ -233,12 +233,12 @@ export const PROJECTS: Project[] = [
     url: "https://obsidian-ai-1.vercel.app/",
     featured: true,
     shortDescription:
-      "An intelligent, autonomous AI agent web application built with modern Next.js architecture and deployed on Vercel.",
+      "An intelligent, autonomous AI agent web application built with modern React.js architecture and deployed on Vercel.",
     documentation: {
       overview:
         "Obsidian AI is a custom-engineered AI agent designed to streamline complex reasoning, workflow automation, and interactive user assistance.",
       architecture:
-        "Built on Next.js with TypeScript, modular agent orchestration, streaming responses, and a responsive glassmorphic interface.",
+        "Built on React.js with TypeScript, modular agent orchestration, streaming responses, and a responsive glassmorphic interface.",
       responsibilities: [
         "Designed the end-to-end agent architecture, prompt engineering, and state management.",
         "Implemented streaming AI interactions and clean, accessible UI/UX.",
@@ -247,7 +247,7 @@ export const PROJECTS: Project[] = [
       impact:
         "Demonstrates practical application of LLM orchestration, Claude-inspired reasoning patterns, and production AI engineering.",
     },
-    technologies: ["Next.js", "TypeScript", "AI Agents", "LLM Integration", "Vercel"],
+    technologies: ["React.js", "TypeScript", "AI Agents", "LLM Integration", "Vercel"],
   },
   {
     id: "tamm-abu-dhabi",
@@ -584,6 +584,82 @@ export const PROJECTS: Project[] = [
         "Extended Kduco school management capabilities to mobile devices for seamless on-the-go access.",
     },
     technologies: ["Flutter", "Dart", "REST APIs", "Django / FastAPI", "Android & iOS"],
+  },
+  {
+    id: "kaplan-business-challenge",
+    name: "Kaplan Business Challenge",
+    clientOrContext: "Kaplan | Business & Finance Simulation",
+    category: "Enterprise Web",
+    timeline: "2022 – 2023",
+    status: "Completed",
+    role: "Frontend Developer",
+    url: "https://kaplan.com/",
+    shortDescription:
+      "Interactive strategic training workshop platform in a real-life simulation format to improve employees' business and finance skills.",
+    documentation: {
+      overview:
+        "The Kaplan Business Challenge is an interactive corporate training platform enabling employees to sharpen business and finance skills through real-life simulation workshops.",
+      architecture:
+        "React.js + TypeScript + Redux Toolkit frontend with modular admin and participant simulation interfaces.",
+      responsibilities: [
+        "Developed admin and user-side functionality for interactive business simulation workflows.",
+        "Implemented API integration, reusable component design, and ongoing maintenance.",
+        "Handled direct client communication for requirement alignment and delivery.",
+      ],
+      impact:
+        "Delivered an engaging, real-life strategic simulation experience for enterprise finance and business training.",
+    },
+    technologies: ["React.js", "Redux Toolkit", "TypeScript"],
+  },
+  {
+    id: "jhatpat-rider",
+    name: "Jhatpat Rider",
+    clientOrContext: "Jhatpat | Ride-Booking Mobile App",
+    category: "Mobile Apps",
+    timeline: "2023 – 2024",
+    status: "Completed",
+    role: "Mobile Application Developer (React Native)",
+    shortDescription:
+      "On-demand ride-booking mobile app for passengers featuring real-time location tracking, fare estimation, and seamless trip management.",
+    documentation: {
+      overview:
+        "Jhatpat Rider enables passengers to book rides quickly, track drivers in real time, and manage trips on Android and iOS.",
+      architecture:
+        "React Native + TypeScript cross-platform mobile client with real-time maps, geolocation, and REST/WebSocket ride-matching APIs.",
+      responsibilities: [
+        "Built the passenger ride-booking flow, live map tracking, and trip history UI in React Native & TypeScript.",
+        "Integrated real-time location updates, fare calculation, and booking state management.",
+        "Optimized performance for smooth Android and iOS experiences.",
+      ],
+      impact:
+        "Delivered a fast, reliable rider experience for on-demand urban mobility.",
+    },
+    technologies: ["React Native", "TypeScript", "Maps & Geolocation", "Android & iOS"],
+  },
+  {
+    id: "jhatpat-driver",
+    name: "Jhatpat Driver",
+    clientOrContext: "Jhatpat | Driver Partner Mobile App",
+    category: "Mobile Apps",
+    timeline: "2023 – 2024",
+    status: "Completed",
+    role: "Mobile Application Developer (React Native)",
+    shortDescription:
+      "Dedicated driver partner mobile app for accepting ride requests, navigating routes, and tracking daily earnings in real time.",
+    documentation: {
+      overview:
+        "Jhatpat Driver empowers driver partners with instant ride request alerts, turn-by-turn navigation integration, and earnings dashboards.",
+      architecture:
+        "React Native + TypeScript mobile application with background location tracking and real-time dispatch synchronization.",
+      responsibilities: [
+        "Developed driver onboarding, ride acceptance/rejection workflows, and live trip status updates.",
+        "Implemented real-time GPS broadcasting and earnings summary views in React Native & TypeScript.",
+        "Ensured reliable cross-platform behavior across Android and iOS devices.",
+      ],
+      impact:
+        "Streamlined driver dispatch, navigation, and earnings transparency.",
+    },
+    technologies: ["React Native", "TypeScript", "Real-Time GPS", "Android & iOS"],
   },
 ];
 
