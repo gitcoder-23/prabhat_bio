@@ -1,0 +1,524 @@
+import {
+  Certification,
+  Education,
+  Experience,
+  Profile,
+  Project,
+  SkillCategory,
+} from "@/types/portfolio";
+
+export const PROFILE_DATA: Profile = {
+  name: "Prabhat Kanti Pandit",
+  headline: "Senior Associate (Assistant Manager) | Full-Stack & AI Engineer",
+  currentRole: "Senior Associate (Assistant Manager)",
+  currentCompany: "PwC India",
+  experienceYears: "6.11+ Years",
+  location: "Sector V, Salt Lake, Kolkata, India",
+  email: "prabhatece21@gmail.com",
+  phone: "+91-9875626672",
+  summary:
+    "Senior Software Engineer & Assistant Manager with 6.11+ years of experience architecting scalable web, mobile, and AI-enabled applications. Specialized in React.js, Next.js, TypeScript, Node.js, Python (Django/FastAPI), React Native, and Flutter, with hands-on expertise in AI agent development (Obsidian AI), cloud-native deployments, and SOLID software architecture.",
+  highlights: [
+    "6.11+ years delivering enterprise-grade MERN, Next.js, Python, and cross-platform mobile solutions.",
+    "Currently Senior Associate (Assistant Manager) at PwC India, contributing to AI Enablement & government digital transformation.",
+    "Creator of Obsidian AI — an autonomous AI agent platform deployed on Vercel.",
+    "Certified in Anthropic Claude and Google Cloud Platform (all certificate programs).",
+    "Strong command of SOLID principles, Redux Toolkit, GraphQL, PostgreSQL, Docker, Kubernetes, and CI/CD.",
+  ],
+  languages: ["English", "Hindi", "Bengali"],
+  socials: [
+    {
+      label: "GitHub",
+      href: "https://github.com/gitcoder-23",
+      platform: "github",
+    },
+    {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/prabhat-kanti-pandit-softwareengineer/",
+      platform: "linkedin",
+    },
+    {
+      label: "Obsidian AI",
+      href: "https://obsidian-ai-1.vercel.app/",
+      platform: "website",
+    },
+    {
+      label: "Email",
+      href: "mailto:prabhatece21@gmail.com",
+      platform: "email",
+    },
+  ],
+};
+
+export const SKILL_CATEGORIES: SkillCategory[] = [
+  {
+    id: "frontend",
+    title: "Frontend & UI Architecture",
+    description: "Type-safe, accessible, high-performance web interfaces",
+    skills: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "Redux Toolkit",
+      "Gatsby",
+      "Tailwind CSS",
+      "Material UI",
+      "Ant Design",
+      "HTML5 / CSS3 / SCSS",
+    ],
+  },
+  {
+    id: "backend",
+    title: "Backend, APIs & Python",
+    description: "Scalable microservices, RESTful & GraphQL APIs",
+    skills: [
+      "Node.js",
+      "Express.js",
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "FastAPI",
+      "GraphQL",
+      "RESTful APIs",
+      "JWT / OAuth",
+      "Strapi & Contentful CMS",
+    ],
+  },
+  {
+    id: "mobile",
+    title: "Cross-Platform Mobile",
+    description: "Production Android & iOS applications",
+    skills: [
+      "React Native",
+      "Flutter",
+      "Dart",
+      "Expo",
+      "Provider / Bloc / GetX",
+      "Android Studio",
+      "Xcode (iOS)",
+    ],
+  },
+  {
+    id: "ai-cloud",
+    title: "AI Engineering, Cloud & DevOps",
+    description: "LLM agents, cloud infrastructure, and automated delivery",
+    skills: [
+      "AI Agents (Obsidian AI)",
+      "Claude / LLM Integration",
+      "Google Cloud Platform (GCP)",
+      "Docker",
+      "Kubernetes",
+      "GitHub CI / GitLab CI",
+      "Vercel / Netlify / Heroku",
+      "GitHub Copilot",
+    ],
+  },
+  {
+    id: "data-testing",
+    title: "Databases, Testing & Agile",
+    description: "Reliable persistence, automated testing, and team leadership",
+    skills: [
+      "PostgreSQL",
+      "MySQL / MariaDB",
+      "MongoDB",
+      "Firebase",
+      "Sequelize",
+      "Jest & React Testing Library",
+      "Enzyme",
+      "JIRA / Agile / Scrum",
+    ],
+  },
+];
+
+export const EXPERIENCES: Experience[] = [
+  {
+    id: "pwc",
+    role: "Senior Associate (Assistant Manager)",
+    company: "PwC India",
+    period: "July 2026 – Present",
+    location: "Kolkata, India",
+    isCurrent: true,
+    summary:
+      "Leading full-stack engineering and AI enablement initiatives for large-scale digital transformation programs.",
+    highlights: [
+      "Spearheading frontend and full-stack architecture for the TAMM – Open a Business Journey (Abu Dhabi Government) platform.",
+      "Collaborating across AI Enablement and AD Locker workstreams to deliver intelligent automation and seamless digital workflows.",
+      "Enforcing TypeScript best practices, Redux Toolkit state architecture, and SOLID design patterns across cross-functional teams.",
+    ],
+    technologies: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "GitLab",
+      "AI Enablement",
+    ],
+  },
+  {
+    id: "ltimindtree",
+    role: "Specialist – Software Engineer",
+    company: "LTIMindtree",
+    period: "January 2025 – July 2026",
+    location: "India",
+    summary:
+      "Architected and delivered enterprise analytics and promotional forecasting platforms for Procter & Gamble (P&G).",
+    highlights: [
+      "Built core modules for Centrum, DPI (Demand Planning Insights), and Customer Promo Forecaster.",
+      "Designed interactive forecasting dashboards with Recharts, Material UI, and Tailwind CSS backed by Node.js and PostgreSQL.",
+      "Owned timeline estimation, UI architecture, client communication, and production deployments.",
+    ],
+    technologies: [
+      "React.js",
+      "TypeScript",
+      "Redux Toolkit",
+      "Material UI",
+      "Recharts",
+      "Node.js",
+      "PostgreSQL",
+      "Jest & RTL",
+    ],
+  },
+  {
+    id: "capital-numbers",
+    role: "Software Engineer",
+    company: "Capital Numbers Infotech Pvt. Ltd.",
+    period: "May 2021 – January 2025",
+    location: "Kolkata, India",
+    summary:
+      "Delivered full-stack web and cross-platform mobile applications across energy, edtech, e-commerce, and healthcare domains.",
+    highlights: [
+      "Built MERN/PostgreSQL platforms including PowerOps, PowerViz, Wireless World Ecommerce, and Mentem by UNSW.",
+      "Developed and shipped 5+ production mobile apps in React Native and Flutter (ShapeUp4Life, Ask Teddi, Happi, Mixa).",
+      "Managed end-to-end delivery from Figma-to-code conversion to REST/GraphQL integration and App Store/Play Store releases.",
+    ],
+    technologies: [
+      "React.js",
+      "Next.js",
+      "Gatsby",
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "Python / Django",
+      "PostgreSQL",
+    ],
+  },
+  {
+    id: "clixlogic",
+    role: "Junior Developer",
+    company: "Clixlogic",
+    period: "March 2018 – August 2019",
+    location: "India",
+    summary:
+      "Built foundational web applications, responsive UIs, and backend integrations.",
+    highlights: [
+      "Developed responsive web interfaces using HTML5, CSS3, JavaScript, and modern frontend frameworks.",
+      "Integrated RESTful APIs and SQL databases while collaborating in Agile sprints.",
+    ],
+    technologies: ["JavaScript", "HTML5", "CSS3", "SQL", "REST APIs"],
+  },
+];
+
+export const PROJECTS: Project[] = [
+  {
+    id: "obsidian-ai",
+    name: "Obsidian AI",
+    clientOrContext: "Personal AI Agent Initiative",
+    category: "AI & Agents",
+    timeline: "2026 – Present",
+    status: "Live",
+    role: "Creator & Lead AI Engineer",
+    url: "https://obsidian-ai-1.vercel.app/",
+    featured: true,
+    shortDescription:
+      "An intelligent, autonomous AI agent web application built with modern Next.js architecture and deployed on Vercel.",
+    documentation: {
+      overview:
+        "Obsidian AI is a custom-engineered AI agent designed to streamline complex reasoning, workflow automation, and interactive user assistance.",
+      architecture:
+        "Built on Next.js with TypeScript, modular agent orchestration, streaming responses, and a responsive glassmorphic interface.",
+      responsibilities: [
+        "Designed the end-to-end agent architecture, prompt engineering, and state management.",
+        "Implemented streaming AI interactions and clean, accessible UI/UX.",
+        "Deployed and optimized production builds on Vercel.",
+      ],
+      impact:
+        "Demonstrates practical application of LLM orchestration, Claude-inspired reasoning patterns, and production AI engineering.",
+    },
+    technologies: ["Next.js", "TypeScript", "AI Agents", "LLM Integration", "Vercel"],
+  },
+  {
+    id: "tamm-abu-dhabi",
+    name: "TAMM – Open a Business Journey",
+    clientOrContext: "PwC India | Abu Dhabi Government (UAE)",
+    category: "Enterprise Web",
+    timeline: "Oct 2026 – Dec 2026",
+    status: "Live",
+    role: "Senior Associate (Full-Stack)",
+    featured: true,
+    shortDescription:
+      "Integrated digital government services platform in Abu Dhabi simplifying business establishment through intelligent automation and AI assistance.",
+    documentation: {
+      overview:
+        "TAMM is Abu Dhabi's unified government services ecosystem. The Open a Business initiative modernizes licensing and business setup journeys.",
+      architecture:
+        "React.js + TypeScript frontend with Redux Toolkit state management, Node.js/Express.js REST APIs, PostgreSQL, and AI Enablement / AD Locker integrations.",
+      responsibilities: [
+        "Developed and enhanced business journey workflows and administrative interfaces.",
+        "Collaborated across AI Enablement and AD Locker workstreams.",
+        "Implemented predictable state management with Redux Toolkit and strict TypeScript.",
+      ],
+      impact:
+        "Accelerated digital government service modernization and improved citizen/business onboarding efficiency.",
+    },
+    technologies: [
+      "React.js",
+      "TypeScript",
+      "Redux Toolkit",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "GitLab",
+    ],
+  },
+  {
+    id: "pg-centrum",
+    name: "Centrum & Customer Promo Forecaster",
+    clientOrContext: "LTIMindtree | Procter & Gamble (P&G)",
+    category: "Enterprise Web",
+    timeline: "Feb 2025 – Jul 2026",
+    status: "Completed",
+    role: "Specialist – Software Engineer",
+    featured: true,
+    shortDescription:
+      "Predictive analytics and promotional planning platform for Procter & Gamble to optimize retail ROI.",
+    documentation: {
+      overview:
+        "Internal enterprise web application enabling P&G teams to forecast promotion performance and manage retail channel configurations.",
+      architecture:
+        "React.js, TypeScript, Redux Toolkit, Material UI & Tailwind CSS frontend; Node.js, Express.js, and PostgreSQL backend; tested with Jest & RTL.",
+      responsibilities: [
+        "Built admin panel modules for user management, promotional configurations, and forecast settings.",
+        "Designed RESTful APIs in Node.js/Express.js and integrated real-time forecasting data.",
+        "Optimized rendering performance via memoization and clean Redux Toolkit slices.",
+      ],
+      impact:
+        "Enabled data-driven promotional planning and improved ROI visibility across retail channels.",
+    },
+    technologies: [
+      "React.js",
+      "TypeScript",
+      "Redux Toolkit",
+      "Material UI",
+      "Node.js",
+      "PostgreSQL",
+      "Jest",
+    ],
+  },
+  {
+    id: "pg-dpi",
+    name: "DPI (Demand Planning Insights)",
+    clientOrContext: "LTIMindtree | Procter & Gamble (P&G)",
+    category: "Enterprise Web",
+    timeline: "Aug 2025 – Nov 2025",
+    status: "Completed",
+    role: "Specialist – Software Engineer",
+    shortDescription:
+      "Interactive demand forecasting and analytics dashboard for P&G supply chain and planning teams.",
+    documentation: {
+      overview:
+        "Analytics platform allowing business users to visualize demand trends, drill down into tabular records, and monitor forecast accuracy.",
+      architecture:
+        "React.js, TypeScript, Redux Toolkit, Recharts, Material UI, Node.js, and PostgreSQL.",
+      responsibilities: [
+        "Built interactive forecasting charts and trend monitoring modules using Recharts.",
+        "Implemented advanced filtering, sorting, and drill-down capabilities in data tables.",
+        "Created Node.js REST APIs for real-time analytics data.",
+      ],
+      impact:
+        "Streamlined demand trend analysis and executive reporting for P&G planners.",
+    },
+    technologies: [
+      "React.js",
+      "TypeScript",
+      "Recharts",
+      "Redux Toolkit",
+      "Material UI",
+      "Node.js",
+      "PostgreSQL",
+    ],
+  },
+  {
+    id: "powerops-powerviz",
+    name: "PowerOps & PowerViz",
+    clientOrContext: "Capital Numbers | Energy Analytics",
+    category: "Enterprise Web",
+    timeline: "Mar 2024 – Aug 2025",
+    status: "Completed",
+    role: "MERN Stack Developer",
+    url: "https://powerops.app/",
+    shortDescription:
+      "Real-time energy management and data visualization platforms with predictive analytics and automated controls.",
+    documentation: {
+      overview:
+        "Dual enterprise platforms transforming complex energy consumption data into actionable dashboards, charts, and cost-saving controls.",
+      architecture:
+        "React.js, TypeScript, Redux Toolkit, SCSS frontend paired with Node.js REST APIs and optimized PostgreSQL queries.",
+      responsibilities: [
+        "Developed both Admin and User portals with interactive energy consumption dashboards.",
+        "Designed and optimized PostgreSQL queries for high-volume time-series analytics.",
+        "Built RESTful APIs in Node.js for real-time monitoring and system integration.",
+      ],
+      impact:
+        "Helped organizations track energy inefficiencies and make data-driven sustainability decisions.",
+    },
+    technologies: [
+      "React.js",
+      "TypeScript",
+      "Redux Toolkit",
+      "Node.js",
+      "PostgreSQL",
+      "SCSS",
+    ],
+  },
+  {
+    id: "kduco-web",
+    name: "Kduco Web | School Management System",
+    clientOrContext: "Full-Stack Python & React",
+    category: "Enterprise Web",
+    timeline: "Jan 2023 – Jun 2023",
+    status: "Completed",
+    role: "Full-Stack Developer (Python + React)",
+    shortDescription:
+      "Comprehensive school administration, attendance tracking, and academic operations platform.",
+    documentation: {
+      overview:
+        "End-to-end web platform streamlining student, teacher, attendance, and academic record management.",
+      architecture:
+        "Python, Django, Django REST Framework, and FastAPI backend with PostgreSQL; React.js & TypeScript frontend.",
+      responsibilities: [
+        "Built scalable backend services and RESTful APIs using Django, DRF, and FastAPI.",
+        "Implemented full CRUD workflows for students, teachers, and attendance.",
+        "Managed PostgreSQL schema and optimized API response times.",
+      ],
+      impact:
+        "Digitized core school administration workflows with high reliability.",
+    },
+    technologies: [
+      "Python",
+      "Django",
+      "FastAPI",
+      "React.js",
+      "TypeScript",
+      "PostgreSQL",
+    ],
+  },
+  {
+    id: "wireless-world-mentem",
+    name: "Wireless World & Mentem by UNSW",
+    clientOrContext: "Capital Numbers | E-Commerce & EdTech",
+    category: "Enterprise Web",
+    timeline: "Dec 2023 – Mar 2024",
+    status: "Completed",
+    role: "Frontend / Next.js Developer",
+    url: "https://www.mentem.co/",
+    shortDescription:
+      "SEO-optimized Next.js e-commerce platform and Gatsby/Contentful workforce reskilling platform for UNSW.",
+    documentation: {
+      overview:
+        "High-performance web applications leveraging SSR/SSG, headless CMS (Strapi & Contentful), and GraphQL.",
+      architecture:
+        "Next.js + Redux Toolkit + Strapi + GraphQL (Wireless World); Gatsby + Contentful + GraphQL (Mentem by UNSW).",
+      responsibilities: [
+        "Built product listing, search, filtering, cart, and checkout flows in Next.js.",
+        "Integrated Contentful CMS and GraphQL queries for dynamic content in Gatsby.",
+        "Optimized Core Web Vitals, SEO, and page load speeds.",
+      ],
+      impact:
+        "Delivered fast, SEO-friendly digital storefronts and learning portals.",
+    },
+    technologies: [
+      "Next.js",
+      "Gatsby",
+      "GraphQL",
+      "Redux Toolkit",
+      "Strapi",
+      "Contentful",
+    ],
+  },
+  {
+    id: "mobile-health-suite",
+    name: "Ask Teddi, ShapeUp4Life & Happi",
+    clientOrContext: "Solutions4Health | Mobile Health Suite",
+    category: "Mobile Apps",
+    timeline: "2021 – 2023",
+    status: "Completed",
+    role: "Mobile Application Developer",
+    url: "https://play.google.com/store/apps/details?id=com.AskTeddi.Solutions4Health",
+    shortDescription:
+      "Suite of production Android & iOS health, AI parenting support, and wellbeing apps built with React Native & Flutter.",
+    documentation: {
+      overview:
+        "Published mobile applications on Google Play & App Store supporting early-years parenting (Ask Teddi AI), weight management (ShapeUp4Life), and mental wellbeing (Happi).",
+      architecture:
+        "React Native + Redux Toolkit + TypeScript (Ask Teddi, ShapeUp4Life) and Flutter + Provider/Bloc/GetX (Happi, Mixa, DASSB).",
+      responsibilities: [
+        "Set up mobile projects from scratch and converted Figma designs into pixel-perfect native UIs.",
+        "Implemented state management with Redux Toolkit, Provider, Bloc, and GetX.",
+        "Managed Android & iOS builds and store deployments.",
+      ],
+      impact:
+        "Successfully shipped multiple public health and wellbeing apps serving thousands of users.",
+    },
+    technologies: [
+      "React Native",
+      "Flutter",
+      "Dart",
+      "TypeScript",
+      "Redux Toolkit",
+      "Android & iOS",
+    ],
+  },
+];
+
+export const CERTIFICATIONS: Certification[] = [
+  {
+    id: "claude-cert",
+    title: "Claude AI Certificate",
+    issuer: "Anthropic",
+    category: "AI & Agents",
+    description:
+      "Completed Anthropic Claude certification covering prompt engineering, tool use, and building reliable AI agent workflows.",
+    badgeText: "AI Certified",
+  },
+  {
+    id: "gcp-all",
+    title: "Google Cloud All Certificate Programs",
+    issuer: "Google Cloud",
+    category: "Cloud & DevOps",
+    description:
+      "Completed all Google Cloud certificate programs spanning cloud architecture, Kubernetes, data engineering, and generative AI.",
+    badgeText: "GCP Certified",
+  },
+];
+
+export const EDUCATION: Education[] = [
+  {
+    id: "btech",
+    degree: "B.Tech in Electronics & Communication Engineering",
+    institution: "Institute of Engineering and Management (IEM)",
+    location: "Sector V, Salt Lake, Kolkata",
+    period: "2014 – 2017",
+    score: "CGPA: 8.20",
+  },
+  {
+    id: "diploma",
+    degree: "Diploma in Electronics & Telecommunication",
+    institution: "JLD College of Engineering and Management",
+    location: "Kolkata",
+    period: "2011 – 2014",
+    score: "86.1%",
+  },
+];
