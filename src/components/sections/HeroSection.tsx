@@ -103,16 +103,16 @@ export function HeroSection() {
 
           <div className="lg:col-span-5">
             <GlassCard className="animate-float-slow p-6 sm:p-7">
-              <div className="flex items-center justify-between border-b border-slate-200/70 pb-4 dark:border-slate-700/60">
+              <div className="flex items-center justify-between gap-3 border-b border-slate-200/70 pb-4 dark:border-slate-700/60">
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
                     Executive Snapshot
                   </p>
-                  <h2 className="mt-1 text-lg font-bold text-slate-900 dark:text-white">
-                    Career Highlights &amp; Impact
+                  <h2 className="mt-1 whitespace-nowrap text-lg font-bold text-slate-900 dark:text-white">
+                    Career Highlights
                   </h2>
                 </div>
-                <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                <span className="shrink-0 whitespace-nowrap rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
                   Available for Impact
                 </span>
               </div>
