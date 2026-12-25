@@ -206,7 +206,7 @@ export function ProjectsSection() {
               </div>
             </div>
 
-            {activeProject.url && (
+            {/* {activeProject.url && (
               <div className="mt-6 flex justify-end">
                 <a
                   href={activeProject.url}
@@ -218,7 +218,7 @@ export function ProjectsSection() {
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
               </div>
-            )}
+            )} */}
           </div>
         </div>
       )}

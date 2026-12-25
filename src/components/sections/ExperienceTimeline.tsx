@@ -10,7 +10,7 @@ export function ExperienceTimeline() {
         <SectionHeading
           eyebrow="Career Trajectory"
           title="Professional Experience Timeline"
-          subtitle="6.11+ years of progressive engineering leadership across PwC India, LTIMindtree, Capital Numbers, and Clixlogic."
+          subtitle="7+ years of progressive engineering leadership across PwC India, LTIMindtree, Capital Numbers, and Clixlogic."
         />
 
         <div className="relative space-y-6 before:absolute before:left-4 before:top-2 before:h-[calc(100%-1rem)] before:w-0.5 before:bg-gradient-to-b before:from-indigo-500 before:via-cyan-500 before:to-transparent md:before:left-6">

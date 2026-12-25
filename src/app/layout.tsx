@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title:
     "Prabhat Kanti Pandit | Senior Associate (Assistant Manager) & Full-Stack AI Engineer",
   description:
-    "Portfolio of Prabhat Kanti Pandit — Senior Associate (Assistant Manager) at PwC India with 6.11+ years of experience in React, Next.js, TypeScript, Node.js, Python, React Native, Flutter, Google Cloud, Claude AI, and Obsidian AI.",
+    "Portfolio of Prabhat Kanti Pandit — Senior Associate (Assistant Manager) at PwC India with 7+ years of experience in React, Next.js, TypeScript, Node.js, Python, React Native, Flutter, Google Cloud, Claude AI, and Obsidian AI.",
   keywords: [
     "Prabhat Kanti Pandit",
     "Senior Associate PwC India",

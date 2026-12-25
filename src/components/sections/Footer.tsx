@@ -25,10 +25,13 @@ export function Footer() {
                 <Mail className="h-4 w-4 text-indigo-500" />
                 {PROFILE_DATA.email}
               </a>
-              <span className="inline-flex items-center gap-1.5">
+              <a
+                href={`tel:${PROFILE_DATA.phone.replace(/[^+\d]/g, "")}`}
+                className="inline-flex items-center gap-1.5 hover:text-indigo-600 dark:hover:text-indigo-400"
+              >
                 <Phone className="h-4 w-4 text-indigo-500" />
                 {PROFILE_DATA.phone}
-              </span>
+              </a>
             </div>
           </div>
 
@@ -64,8 +67,7 @@ export function Footer() {
         </div>
 
         <p className="mt-8 border-t border-slate-200/60 pt-6 text-center text-xs text-slate-500 dark:border-slate-800/60 dark:text-slate-500">
-          © 2026 {PROFILE_DATA.name}. Built with Next.js,
-          TypeScript, Tailwind CSS & SOLID Architecture.
+          © 2026 {PROFILE_DATA.name}. All rights reserved. Crafted with passion for scalable engineering &amp; AI.
         </p>
       </div>
     </footer>

@@ -12,14 +12,14 @@ export const PROFILE_DATA: Profile = {
   headline: "Senior Associate (Assistant Manager) | Full-Stack & AI Engineer",
   currentRole: "Senior Associate (Assistant Manager)",
   currentCompany: "PwC India",
-  experienceYears: "6.11+ Years",
-  location: "Sector V, Salt Lake, Kolkata, India",
+  experienceYears: "7+ Years",
+  location: "Kolkata, India",
   email: "prabhatece21@gmail.com",
   phone: "+91-9875626672",
   summary:
-    "Senior Software Engineer & Assistant Manager with 6.11+ years of experience architecting scalable web, mobile, and AI-enabled applications. Specialized in React.js, Next.js, TypeScript, Node.js, Python (Django/FastAPI), React Native, and Flutter, with hands-on expertise in AI agent development (Obsidian AI), cloud-native deployments, and SOLID software architecture.",
+    "Senior Software Engineer & Assistant Manager with 7+ years of experience architecting scalable web, mobile, and AI-enabled applications. Specialized in React.js, Next.js, TypeScript, JavaScript, Node.js, Python (Django/FastAPI), React Native, and Flutter, with hands-on expertise in AI agent development (Obsidian AI), cloud-native deployments, and SOLID software architecture.",
   highlights: [
-    "6.11+ years delivering enterprise-grade MERN, Next.js, Python, and cross-platform mobile solutions.",
+    "7+ years delivering enterprise-grade MERN, Next.js, Python, and cross-platform mobile solutions.",
     "Currently Senior Associate (Assistant Manager) at PwC India, contributing to AI Enablement & government digital transformation.",
     "Creator of Obsidian AI — an autonomous AI agent platform deployed on Vercel.",
     "Certified in Anthropic Claude and Google Cloud Platform (all certificate programs).",
@@ -449,37 +449,141 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    id: "mobile-health-suite",
-    name: "Ask Teddi, ShapeUp4Life & Happi",
-    clientOrContext: "Solutions4Health | Mobile Health Suite",
+    id: "ask-teddi",
+    name: "Ask Teddi",
+    clientOrContext: "Solutions4Health | AI Parenting Support",
     category: "Mobile Apps",
-    timeline: "2021 – 2023",
+    timeline: "2022 – 2023",
     status: "Completed",
     role: "Mobile Application Developer",
     url: "https://play.google.com/store/apps/details?id=com.AskTeddi.Solutions4Health",
     shortDescription:
-      "Suite of production Android & iOS health, AI parenting support, and wellbeing apps built with React Native & Flutter.",
+      "Early years (0–5) AI robo-support mobile app built with evidence-based data, health visitor insights, and conversational AI.",
     documentation: {
       overview:
-        "Published mobile applications on Google Play & App Store supporting early-years parenting (Ask Teddi AI), weight management (ShapeUp4Life), and mental wellbeing (Happi).",
+        "Teddi is an early-years (0–5) robo-support application empowering parents with evidence-based advice, trusted resources, and AI-driven conversational support.",
       architecture:
-        "React Native + Redux Toolkit + TypeScript (Ask Teddi, ShapeUp4Life) and Flutter + Provider/Bloc/GetX (Happi, Mixa, DASSB).",
+        "React Native + Redux Toolkit + TypeScript for cross-platform Android & iOS.",
       responsibilities: [
-        "Set up mobile projects from scratch and converted Figma designs into pixel-perfect native UIs.",
-        "Implemented state management with Redux Toolkit, Provider, Bloc, and GetX.",
-        "Managed Android & iOS builds and store deployments.",
+        "Set up the React Native project from scratch and converted Figma designs into native UI.",
+        "Implemented Redux Toolkit state management and conversational AI chat flows.",
+        "Managed Android & iOS builds and Google Play Store deployment.",
       ],
       impact:
-        "Successfully shipped multiple public health and wellbeing apps serving thousands of users.",
+        "Delivered 24/7 AI-assisted parenting guidance to families across Android and iOS.",
     },
     technologies: [
       "React Native",
-      "Flutter",
-      "Dart",
+      "TypeScript",
+      "Redux Toolkit",
+      "AI Chat",
+      "Android & iOS",
+    ],
+  },
+  {
+    id: "shapeup4life",
+    name: "ShapeUp4Life",
+    clientOrContext: "Solutions4Health | Health Management",
+    category: "Mobile Apps",
+    timeline: "2021 – 2022",
+    status: "Completed",
+    role: "Mobile Application Developer",
+    url: "https://play.google.com/store/apps/details?id=com.shapeup4life.solutions4health",
+    shortDescription:
+      "12-week health & weight management mobile app featuring weekly video coaching, craving support, and nutrition tracking.",
+    documentation: {
+      overview:
+        "ShapeUp4Life helps users improve health and wellbeing through a structured 12-week lifestyle program with weekly videos and food label education.",
+      architecture:
+        "React Native + Redux Toolkit + TypeScript for Android & iOS.",
+      responsibilities: [
+        "Architected the mobile app from scratch from Figma specifications.",
+        "Built video playback, progress tracking, and Redux Toolkit state management.",
+        "Published and maintained production releases on Android & iOS.",
+      ],
+      impact:
+        "Helped users build sustainable lifestyle habits and achieve measurable weight-loss goals.",
+    },
+    technologies: [
+      "React Native",
       "TypeScript",
       "Redux Toolkit",
       "Android & iOS",
     ],
+  },
+  {
+    id: "happi-wellbeing",
+    name: "Happi: Your Wellbeing Guide",
+    clientOrContext: "Solutions4Health | Mental Wellbeing",
+    category: "Mobile Apps",
+    timeline: "2021 – 2022",
+    status: "Completed",
+    role: "Mobile Application Developer",
+    url: "https://play.google.com/store/apps/details?id=com.happi.solutions4health",
+    shortDescription:
+      "Flutter-based wellbeing mobile app combining science, philosophy, and art to help users manage stress and build healthy habits.",
+    documentation: {
+      overview:
+        "Happi guides users to get active, eat healthier, and manage stress through curated wellbeing programs.",
+      architecture: "Flutter + Dart + Provider state management for Android & iOS.",
+      responsibilities: [
+        "Set up the Flutter project from scratch and translated Figma designs into responsive widgets.",
+        "Implemented Provider state management and API integrations.",
+        "Delivered cross-platform builds for Android and iOS.",
+      ],
+      impact:
+        "Provided an engaging, accessible mental wellbeing companion on Google Play and App Store.",
+    },
+    technologies: ["Flutter", "Dart", "Provider", "Android & iOS"],
+  },
+  {
+    id: "mixa-haircare",
+    name: "Mixa",
+    clientOrContext: "Personal Care | Hair Routine Planner",
+    category: "Mobile Apps",
+    timeline: "2021 – 2022",
+    status: "Completed",
+    role: "Mobile Application Developer",
+    shortDescription:
+      "Specialized Flutter application for planning hair care routines, treatment reminders, and device calendar sync.",
+    documentation: {
+      overview:
+        "Mixa offers personalized hair care recommendations, scheduling tools, treatment reminders, and a library of care tips tailored to diverse hair types.",
+      architecture: "Flutter + Dart + BLoC pattern with device calendar integration.",
+      responsibilities: [
+        "Built the Flutter application from scratch using the BLoC pattern.",
+        "Integrated device calendars for scheduled hair care reminders.",
+        "Converted Figma designs into smooth, responsive Android & iOS screens.",
+      ],
+      impact:
+        "Enabled users to consistently track and maintain personalized hair care routines.",
+    },
+    technologies: ["Flutter", "Dart", "BLoC Pattern", "Android & iOS"],
+  },
+  {
+    id: "kduco-mobile",
+    name: "Kduco Mobile App",
+    clientOrContext: "Kduco | School Management Mobile",
+    category: "Mobile Apps",
+    timeline: "Jan 2023 – Jun 2023",
+    status: "Completed",
+    role: "Mobile Application Developer (Flutter)",
+    shortDescription:
+      "Cross-platform Flutter mobile application for Kduco enabling students, teachers, and parents to track attendance, academics, and school operations.",
+    documentation: {
+      overview:
+        "Companion mobile application to the Kduco School Management System, bringing real-time attendance, academic records, and school notifications to mobile.",
+      architecture:
+        "Flutter + Dart mobile client integrated with Python (Django / FastAPI) RESTful APIs and PostgreSQL.",
+      responsibilities: [
+        "Built the cross-platform mobile application from scratch using Flutter and Dart.",
+        "Integrated Django & FastAPI REST endpoints for student, teacher, and attendance workflows.",
+        "Delivered responsive UI components for Android & iOS.",
+      ],
+      impact:
+        "Extended Kduco school management capabilities to mobile devices for seamless on-the-go access.",
+    },
+    technologies: ["Flutter", "Dart", "REST APIs", "Django / FastAPI", "Android & iOS"],
   },
 ];
 
