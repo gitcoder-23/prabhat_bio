@@ -109,7 +109,7 @@ export function HeroSection() {
                     Executive Snapshot
                   </p>
                   <h2 className="mt-1 text-lg font-bold text-slate-900 dark:text-white">
-                    ATS & HR Highlights
+                    Career Highlights &amp; Impact
                   </h2>
                 </div>
                 <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300">

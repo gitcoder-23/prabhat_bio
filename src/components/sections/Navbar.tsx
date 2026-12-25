@@ -1,7 +1,6 @@
 "use client";
 
 import { ThemeToggle } from "@/components/theme/ThemeToggle";
-import { Sparkles } from "lucide-react";
 
 const NAV_LINKS = [
   { label: "Skills", href: "#skills" },
@@ -22,10 +21,25 @@ export function Navbar() {
           href="#top"
           className="flex items-center gap-2 text-base font-bold tracking-tight text-slate-900 dark:text-white"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-cyan-500 text-white shadow-md shadow-indigo-500/25">
-            <Sparkles className="h-4 w-4" />
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-600 to-cyan-500 text-white shadow-md shadow-indigo-500/25">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              className="h-4 w-4"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="8" r="3.5" fill="currentColor" />
+              <path
+                d="M5.5 19.5C5.5 16.1863 8.41015 13.5 12 13.5C15.5899 13.5 18.5 16.1863 18.5 19.5"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+              />
+            </svg>
           </span>
-          <span>Prabhat.dev</span>
+          <span className="font-serif text-lg italic tracking-normal">
+            Prabhat
+          </span>
         </a>
 
         <div className="hidden items-center gap-6 md:flex">

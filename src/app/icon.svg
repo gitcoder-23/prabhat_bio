@@ -6,17 +6,11 @@
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="16" fill="url(#bg)" />
-  <text
-    x="50%"
-    y="54%"
-    dominant-baseline="middle"
-    text-anchor="middle"
-    fill="#ffffff"
-    font-family="system-ui, -apple-system, sans-serif"
-    font-size="28"
-    font-weight="800"
-    letter-spacing="-1"
-  >
-    PK
-  </text>
+  <circle cx="32" cy="23" r="8" fill="#ffffff" />
+  <path
+    d="M17 48C17 39.7157 23.7157 34 32 34C40.2843 34 47 39.7157 47 48"
+    stroke="#ffffff"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
 </svg>

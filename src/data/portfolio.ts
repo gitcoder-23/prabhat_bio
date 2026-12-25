@@ -19,7 +19,7 @@ export const PROFILE_DATA: Profile = {
   summary:
     "Senior Software Engineer & Assistant Manager with 7+ years of experience architecting scalable web, mobile, and AI-enabled applications. Specialized in React.js, Next.js, TypeScript, JavaScript, Node.js, Python (Django/FastAPI), React Native, and Flutter, with hands-on expertise in AI agent development (Obsidian AI), cloud-native deployments, and SOLID software architecture.",
   highlights: [
-    "7+ years delivering enterprise-grade MERN, Next.js, Python, and cross-platform mobile solutions.",
+    "7+ years delivering enterprise-grade MERN, Next.js, Python, React Native, and Flutter solutions.",
     "Currently Senior Associate (Assistant Manager) at PwC India, contributing to AI Enablement & government digital transformation.",
     "Creator of Obsidian AI — an autonomous AI agent platform deployed on Vercel.",
     "Certified in Anthropic Claude and Google Cloud Platform (all certificate programs).",
